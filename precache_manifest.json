@@ -1,0 +1,323 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "url": "assets/AssetManifest.4f5976ae.bin",
+      "hash": "4f5976ae",
+      "size": 2052,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/AssetManifest.bin.e6f0f655.json",
+      "hash": "e6f0f655",
+      "size": 2738,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/FontManifest.495f8693.json",
+      "hash": "495f8693",
+      "size": 226,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/NOTICES.034068ba",
+      "hash": "034068ba",
+      "size": 1448405,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/brand/logo.4db29555.png",
+      "hash": "4db29555",
+      "size": 17390,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/art.d3f0110b.jpg",
+      "hash": "d3f0110b",
+      "size": 32707,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/biographies.04eb673f.jpg",
+      "hash": "04eb673f",
+      "size": 31636,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/business.1c4d5c0c.jpg",
+      "hash": "1c4d5c0c",
+      "size": 36403,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/children.fba13618.jpg",
+      "hash": "fba13618",
+      "size": 25869,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/comics.016b81b3.jpg",
+      "hash": "016b81b3",
+      "size": 56125,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/cooking.1c620e9e.jpg",
+      "hash": "1c620e9e",
+      "size": 33356,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/economics.49cbcbde.jpg",
+      "hash": "49cbcbde",
+      "size": 47863,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/health.1b5c7f4a.jpg",
+      "hash": "1b5c7f4a",
+      "size": 35716,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/hero.1979725d.jpg",
+      "hash": "1979725d",
+      "size": 151177,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/history.999ce000.jpg",
+      "hash": "999ce000",
+      "size": 52526,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/languages.1ffad7bc.jpg",
+      "hash": "1ffad7bc",
+      "size": 35677,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/novels.633dd6af.jpg",
+      "hash": "633dd6af",
+      "size": 39728,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/philosophy.4847ba4f.jpg",
+      "hash": "4847ba4f",
+      "size": 31152,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/poetry.318d17ab.jpg",
+      "hash": "318d17ab",
+      "size": 24152,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/politics.4d6dc5c6.jpg",
+      "hash": "4d6dc5c6",
+      "size": 65419,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/psychology.cce914b8.jpg",
+      "hash": "cce914b8",
+      "size": 28278,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/religion.d14b25ce.jpg",
+      "hash": "d14b25ce",
+      "size": 19710,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/science.01d3cfe9.jpg",
+      "hash": "01d3cfe9",
+      "size": 32367,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/self_development.eb7e64d6.jpg",
+      "hash": "eb7e64d6",
+      "size": 31493,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/short_stories.b0ce9bf6.jpg",
+      "hash": "b0ce9bf6",
+      "size": 30360,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/tech.9fe9de4d.jpg",
+      "hash": "9fe9de4d",
+      "size": 55201,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/travel.0107e4b2.jpg",
+      "hash": "0107e4b2",
+      "size": 29183,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/photos/young_adult.5f5119e7.jpg",
+      "hash": "5f5119e7",
+      "size": 25009,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/MaterialIcons-Regular.edb71cbc.otf",
+      "hash": "edb71cbc",
+      "size": 7856,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/cupertino_icons/assets/CupertinoIcons.9d8d1c5e.ttf",
+      "hash": "9d8d1c5e",
+      "size": 844,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/material_ui/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/stretch_effect.ab412f07.frag",
+      "hash": "ab412f07",
+      "size": 6737,
+      "urlHashed": true
+    },
+    {
+      "url": "favicon.png",
+      "hash": "f8d0ac46",
+      "size": 274,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter.js",
+      "hash": "d2e7708f",
+      "size": 13169,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter_bootstrap.js",
+      "hash": "cfb0114d",
+      "size": 14872,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-192.png",
+      "hash": "1b339040",
+      "size": 2839,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-512.png",
+      "hash": "39543acc",
+      "size": 7773,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-192.png",
+      "hash": "1b339040",
+      "size": 2839,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-512.png",
+      "hash": "39543acc",
+      "size": 7773,
+      "urlHashed": false
+    },
+    {
+      "url": "index.html",
+      "hash": "ec1cbb41",
+      "size": 3981,
+      "urlHashed": false
+    },
+    {
+      "url": "main.dart.178639c0.js",
+      "hash": "178639c0",
+      "size": 3831995,
+      "urlHashed": true
+    },
+    {
+      "url": "manifest.json",
+      "hash": "2782b4fd",
+      "size": 894,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/dark-1x.png",
+      "hash": "dc95964e",
+      "size": 7645,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/dark-2x.png",
+      "hash": "d6794698",
+      "size": 15125,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/dark-3x.png",
+      "hash": "0fc1a25d",
+      "size": 23114,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/dark-4x.png",
+      "hash": "d8374ef6",
+      "size": 30466,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/light-1x.png",
+      "hash": "dc95964e",
+      "size": 7645,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/light-2x.png",
+      "hash": "d6794698",
+      "size": 15125,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/light-3x.png",
+      "hash": "0fc1a25d",
+      "size": 23114,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/light-4x.png",
+      "hash": "d8374ef6",
+      "size": 30466,
+      "urlHashed": false
+    },
+    {
+      "url": "sw_cleanup.js",
+      "hash": "6044cfd2",
+      "size": 628,
+      "urlHashed": false
+    },
+    {
+      "url": "version.json",
+      "hash": "f3e8f008",
+      "size": 78,
+      "urlHashed": false
+    }
+  ]
+}
